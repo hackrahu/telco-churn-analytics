@@ -61,7 +61,7 @@ Python · SQLite / SQL · Pandas · NumPy · Matplotlib · Seaborn · Jupyter ·
 ## How to run
 
 ```bash
-git clone https://github.com/<your-username>/telco-churn-analytics.git
+git clone https://github.com/hackrahu/telco-churn-analytics.git
 cd telco-churn-analytics
 
 python -m venv .venv
